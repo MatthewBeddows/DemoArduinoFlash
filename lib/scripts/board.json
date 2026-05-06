@@ -1,0 +1,8 @@
+{
+    "board": "Arduino Uno",
+    "mcu": "atmega328p",
+    "programmer": "arduino",
+    "baud": 115200,
+    "hex_file": "firmware.hex",
+    "port": ""
+}

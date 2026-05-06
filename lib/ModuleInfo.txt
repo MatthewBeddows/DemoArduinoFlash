@@ -1,0 +1,6 @@
+[Module] Demo Arduino Flash Module
+[Description] A demonstration module showing how to set up firmware flashing
+for an Arduino board using A4IMApp's built-in script runner.
+This module includes the flash_firmware.py and setup_flash.py scripts,
+a board.json configuration for an Arduino Uno, and a firmware.md guide.
+
